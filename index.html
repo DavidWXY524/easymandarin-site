@@ -4,7 +4,47 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Easy Mandarin — Yiyuyan (Shanghai) Technology Co., Ltd.</title>
-  <meta name="description" content="Easy Mandarin builds apps that help people around the world learn Mandarin Chinese — HSK Dictionary, HSK Reader, Easy Characters and more." />
+  <meta name="description" content="Easy Mandarin builds apps that help people around the world learn Mandarin Chinese — a graded dictionary, graded reading practice, and character breakdowns." />
+  <link rel="canonical" href="https://easymandarin.net/" />
+  <meta name="theme-color" content="#2d6cdf" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232d6cdf'/%3E%3Ctext x='32' y='45' font-size='36' text-anchor='middle' fill='%23ffffff' font-family='sans-serif'%3E%E8%A8%80%3C/text%3E%3C/svg%3E" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Easy Mandarin" />
+  <meta property="og:title" content="Easy Mandarin — Mandarin learning apps" />
+  <meta property="og:description" content="A graded dictionary with pronunciation, graded reading practice, and character breakdowns for learners of Chinese." />
+  <meta property="og:url" content="https://easymandarin.net/" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Yiyuyan (Shanghai) Technology Co., Ltd.",
+    "alternateName": "易宇言（上海）科技有限公司",
+    "url": "https://easymandarin.net/",
+    "email": "support@easymandarin.net",
+    "telephone": "+86-13817558917",
+    "foundingDate": "2026",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "3rd Floor, No. 833 Yinhang Road, Yangpu District",
+      "addressLocality": "Shanghai",
+      "addressRegion": "Shanghai",
+      "addressCountry": "CN"
+    },
+    "contactPoint": [
+      {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "support@easymandarin.net",
+        "telephone": "+86-13817558917",
+        "availableLanguage": ["en", "zh"]
+      }
+    ]
+  }
+  </script>
+
   <style>
     :root {
       --bg: #fbfcfe;
@@ -78,22 +118,33 @@
       margin-top: 22px; background: var(--surface); border: 1px solid var(--line);
       border-radius: 12px; padding: 20px 24px; font-size: 15px;
     }
+    .legal div + div { margin-top: 6px; }
     .legal strong { color: var(--text); }
 
     .contact { text-align: center; }
-    .contact .mail {
-      display: inline-block; margin-top: 18px; font-size: 22px; font-weight: 600;
+    .contact-list {
+      display: flex; flex-wrap: wrap; justify-content: center;
+      gap: 12px; margin-top: 22px;
+    }
+    .contact-list .item {
       border: 1px solid var(--line); background: var(--surface);
-      padding: 14px 28px; border-radius: 12px;
+      padding: 12px 20px; border-radius: 12px; font-size: 15px;
+    }
+    .contact-list .item span { display: block; font-size: 12px; color: var(--muted); margin-bottom: 2px; }
+    .addr {
+      margin-top: 26px; color: var(--muted); font-size: 15px; line-height: 1.8;
     }
 
     footer { padding: 40px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
-    footer .row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    footer .row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
     footer .links a { margin-left: 18px; color: var(--muted); }
+    footer .links a:first-child { margin-left: 0; }
+    footer .entity { margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--line); line-height: 1.8; }
 
     @media (max-width: 640px) {
       .hero h1 { font-size: 32px; }
       .nav-links { display: none; }
+      footer .links a { margin-left: 0; margin-right: 16px; }
     }
   </style>
 </head>
@@ -118,18 +169,18 @@
       <p>
         We build apps that help people around the world learn Mandarin Chinese —
         one character, one word, one story at a time. Designed for international
-        learners, from absolute beginners to advanced HSK students.
+        learners, from absolute beginners to advanced students.
       </p>
       <a class="cta" href="#contact">Get in touch</a>
     </section>
 
     <section id="apps">
       <h2 class="section-title">Our Apps</h2>
-      <p class="section-sub">A growing toolkit for Mandarin learners. (App names shown are tentative.)</p>
+      <p class="section-sub">A growing toolkit for Mandarin learners.</p>
       <div class="cards">
         <div class="card">
           <span class="tag">Dictionary</span>
-          <h3>HSK Dictionary</h3>
+          <h3>EasyMandarin Dictionary</h3>
           <p>
             A clean, modern dictionary built around the HSK vocabulary standards —
             smart lookup, example sentences, and pronunciation at your fingertips.
@@ -137,7 +188,7 @@
         </div>
         <div class="card">
           <span class="tag">Reading</span>
-          <h3>HSK Reader</h3>
+          <h3>EasyMandarin Reader</h3>
           <p>
             Graded reading materials aligned with HSK levels, so learners can practice
             real-world reading at exactly the right difficulty.
@@ -145,7 +196,7 @@
         </div>
         <div class="card">
           <span class="tag">Characters</span>
-          <h3>Easy Characters</h3>
+          <h3>EasyMandarin Characters</h3>
           <p>
             Learn Chinese characters through visual, part-by-part explanations that
             make each component intuitive and memorable.
@@ -162,24 +213,45 @@
         into something approachable, visual, and genuinely enjoyable.
       </p>
       <div class="legal">
-        <div><strong>Company (Chinese):</strong> 易宇言（上海）科技有限公司</div>
         <div><strong>Company (English):</strong> Yiyuyan (Shanghai) Technology Co., Ltd.</div>
+        <div><strong>Company (Chinese):</strong> 易宇言（上海）科技有限公司</div>
+        <div><strong>Registered address:</strong> 3rd Floor, No. 833 Yinhang Road, Yangpu District, Shanghai, China</div>
+        <div><strong>地址：</strong>中国 上海市杨浦区殷行路 833 号 3 楼</div>
+        <div><strong>Telephone:</strong> <a href="tel:+8613817558917">+86 138 1755 8917</a></div>
         <div><strong>Founded:</strong> 2026 · Shanghai, China</div>
       </div>
     </section>
 
     <section id="contact" class="contact">
       <h2 class="section-title">Contact</h2>
-      <p class="section-sub">App support, partnerships, and general inquiries.</p>
-      <div class="mail"><a href="mailto:support@easymandarin.net">support@easymandarin.net</a></div>
+      <p class="section-sub">App support, business inquiries, and privacy requests.</p>
+      <div class="contact-list">
+        <div class="item"><span>Support</span><a href="mailto:support@easymandarin.net">support@easymandarin.net</a></div>
+        <div class="item"><span>Business enquiries</span><a href="mailto:davidwang@easymandarin.net">davidwang@easymandarin.net</a></div>
+        <div class="item"><span>Phone</span><a href="tel:+8613817558917">+86 138 1755 8917</a></div>
+      </div>
+      <p class="addr">
+        Yiyuyan (Shanghai) Technology Co., Ltd.<br>
+        3rd Floor, No. 833 Yinhang Road, Yangpu District, Shanghai, China
+      </p>
     </section>
   </main>
 
   <footer>
-    <div class="wrap row">
-      <div>© 2026 Yiyuyan (Shanghai) Technology Co., Ltd. All rights reserved.</div>
-      <div class="links">
-        <a href="privacy.html">Privacy Policy</a>
+    <div class="wrap">
+      <div class="row">
+        <div>© 2026 Yiyuyan (Shanghai) Technology Co., Ltd. All rights reserved.</div>
+        <div class="links">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Use</a>
+          <a href="support.html">Support</a>
+        </div>
+      </div>
+      <div class="entity">
+        Yiyuyan (Shanghai) Technology Co., Ltd. · 易宇言（上海）科技有限公司<br>
+        3rd Floor, No. 833 Yinhang Road, Yangpu District, Shanghai, China<br>
+        <a href="mailto:support@easymandarin.net">support@easymandarin.net</a> ·
+        <a href="tel:+8613817558917">+86 138 1755 8917</a>
       </div>
     </div>
   </footer>
